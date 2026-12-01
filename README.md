@@ -1,82 +1,65 @@
-# Akachi Flora Nnadi
+<p align="center">
+  <img src="./profile-banner.svg" alt="Akachi Flora Nnadi — DevOps and IT Support" width="100%">
+</p>
 
-### DevOps & IT Support
+<p align="center"><strong>Linux operations · Containerization · Web delivery · Technical support</strong></p>
 
-I focus on reliable systems, practical infrastructure, and clear technical support. My public work includes Linux-based deployment guides and containerized applications using Docker, Docker Compose, and Nginx.
+<p align="center">
+  <a href="https://github.com/Iam-Flora?tab=repositories">Public projects</a> ·
+  <a href="https://koraguardai.com/">Live website experience</a>
+</p>
 
-[GitHub profile](https://github.com/Iam-Flora) · [Public repositories](https://github.com/Iam-Flora?tab=repositories)
+## Profile
 
----
+I work across **DevOps, IT Support, and application delivery**, with hands-on experience preparing Linux environments, serving web applications with Nginx, containerizing services, and supporting website and mobile-app quality workflows. I focus on clear troubleshooting, practical documentation, and dependable delivery.
 
-## About
+## Core areas
 
-I work across DevOps workflows, IT Support, and application delivery. My experience includes Linux deployments, containerized services, cross-platform app quality workflows, and user-facing web experiences. Public projects document hands-on work with Docker, Docker Compose, Nginx, and Ubuntu.
-
-My work spans deployment workflows, application support, and the infrastructure that keeps digital services dependable.
-
-## Areas of focus
-
-**DevOps & deployment** · Linux · Docker · Docker Compose · Nginx · CI/release workflows
-
-**IT Support** · User-focused technical support · troubleshooting
-
-**Application technologies** · Flutter · Dart · SvelteKit · TypeScript · Kotlin · Python · FastAPI · HTML · CSS · JavaScript
+| DevOps & infrastructure | IT Support & quality | Application delivery |
+| --- | --- | --- |
+| Linux / Ubuntu, Docker, Docker Compose, Nginx, deployment and release workflows | User-focused troubleshooting, device setup, emulator and mobile QA, smoke checks, technical documentation | Flutter / Dart, SvelteKit, TypeScript, React, FastAPI, Python, HTML, CSS, JavaScript |
 
 ## Selected experience
 
-### Website experience
+### Website delivery
 
-Contributed to a public-facing product website built with SvelteKit, TypeScript, and JavaScript. The site is organized around home and landing-page routes, reusable components, styling, and a curated set of brand and product assets.
+Contributed to a live, public-facing website built with **SvelteKit, TypeScript, and JavaScript**.
 
-- Built and refined page structure, UI components, styles, and static asset integration.
-- Integrated supplied product demonstration videos, posters, brand symbols, and screen assets into the website experience.
-- Worked with repository tooling for linting, asset reporting, release preparation, and smoke checks.
-- Helped document the architecture, implementation status, and security considerations so the work is easier to review and continue.
+- Built and refined page structure, reusable UI components, styling, and static-asset integration across home and landing-page routes.
+- Integrated supplied product demonstration videos, posters, brand marks, and screen assets into a cohesive web experience.
+- Supported repository workflows for linting, asset reporting, release preparation, and smoke checks.
+- Documented architecture, implementation status, and security considerations to make the project easier to review and maintain.
 
-The website is live: [Visit the website](https://koraguardai.com). The repository also contains draft API and hosting configuration; I do not present those planned services as deployed.
+[View the live website](https://koraguardai.com/)
 
-### Mobile app and service workflows
+### Cross-platform app support
 
-Contributed to a cross-platform Flutter application, primarily using Dart, with platform-specific work and backend integration. My work has included practical account, device, safety, and reliability workflows.
+Contributed to a **Flutter / Dart** mobile application, including platform-aware setup, reliability, and quality workflows.
 
-- Improved device-pairing and recovery flows, including clearer handling when a linked device is forgotten or needs to be paired again.
-- Worked on guardian-facing overview states and device setup guidance, including Android battery-optimization behavior.
-- Added privacy-conscious crash and SOS diagnostics, with a local QA harness and results tracking to support verification.
-- Supported emulator and platform testing workflows, including local Firebase configuration and platform-specific build considerations.
-- Integrated app behavior with Supabase/PostgreSQL-backed records and server-side notification dispatch for Android and iOS devices.
+- Improved device-pairing and recovery experiences and clarified guardian-facing setup and overview states.
+- Worked on Android device guidance, including battery-optimization settings that can affect background behavior.
+- Supported privacy-conscious diagnostics and local QA workflows for verifying sensitive app events.
+- Helped with emulator and platform testing, local service configuration, and app-to-backend notification workflows.
 
-Across both projects, I work at the intersection of user experience, application support, quality checks, and dependable delivery. Project names, repository links, and identifying details are intentionally omitted.
+## Selected public projects
 
-## Selected projects
+### [Linux web deployment guide](https://github.com/Iam-Flora/Pravin-Repo)
 
-### [React deployment guide](https://github.com/Iam-Flora/Pravin-Repo)
-A practical guide to deploying a React application on an Ubuntu virtual machine and serving it with Nginx. It covers installation, building the app, configuring the web server, and checking the deployment.
+A practical walkthrough for building a React site on an Ubuntu virtual machine and serving it through Nginx. Covers package setup, build output, web-root configuration, and basic deployment checks.
 
 `Ubuntu` `Linux` `Nginx` `React`
 
-### [Registration App](https://github.com/Iam-Flora/emanet)
-A full-stack registration application with a React frontend and FastAPI backend. Its public documentation includes a Docker Compose setup and describes authentication and protected routes.
+### [Containerized registration demo](https://github.com/Iam-Flora/emanet)
 
-`Docker Compose` `Docker` `Linux` `React` `FastAPI`
+A React and FastAPI registration demo with Docker Compose, documented API routes, authentication flow, and health checks. The repository README notes that the current backend uses in-memory storage; PostgreSQL is configured in the example but is not yet the application's persistence layer.
 
-### [Lammy Website](https://github.com/Iam-Flora/Lammy-Perfume)
-A responsive static site with documented Docker and Nginx instructions for running it in a container.
+`Docker Compose` `React` `FastAPI` `Python`
 
-`Docker` `Nginx` `HTML` `CSS` `JavaScript`
+### Responsive website examples
 
-### [TechNova Ltd](https://github.com/Iam-Flora/TechNova_Ltd)
-A responsive website project with a Dockerfile and interactive frontend features.
-
-`Docker` `HTML` `CSS` `JavaScript`
-
-## Current focus
-
-Focused on reliable deployments, clear support processes, and dependable website and app experiences.
+- [Lammy Website](https://github.com/Iam-Flora/Lammy-Perfume) — Responsive HTML, CSS, and JavaScript site with Docker and Nginx run instructions.
+- [TechNova Ltd](https://github.com/Iam-Flora/TechNova_Ltd) — Responsive business-site example with interactive frontend sections and a Dockerfile.
 
 ## Contact
 
-[GitHub](https://github.com/Iam-Flora)
-
----
-
-<sub>Public project details above are based on repository documentation. IT Support is included as your stated area of focus; private projects are not identified.</sub>
+[GitHub profile](https://github.com/Iam-Flora)
