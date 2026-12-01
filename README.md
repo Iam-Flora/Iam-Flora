@@ -17,7 +17,7 @@ I work across **DevOps, IT Support, and application delivery**, with hands-on ex
 
 | DevOps & infrastructure | IT Support & quality | Application delivery |
 | --- | --- | --- |
-| Linux / Ubuntu, Docker, Docker Compose, Nginx, deployment and release workflows | User-focused troubleshooting, device setup, emulator and mobile QA, smoke checks, technical documentation | Flutter / Dart, SvelteKit, TypeScript, React, FastAPI, Python, HTML, CSS, JavaScript |
+| Linux / Ubuntu, Docker, Docker Compose, Nginx, deployment and release workflows | User-focused troubleshooting, device setup, emulator and mobile QA, smoke checks, technical documentation | Flutter / Dart, TypeScript, React, FastAPI, Python, HTML, CSS, JavaScript |
 
 ## Selected experience
 
